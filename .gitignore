@@ -1,0 +1,22 @@
+# Android build outputs
+/app/build/
+/build/
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Local config (contains SDK path — don't commit)
+local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Keystore — NEVER commit
+*.keystore
+*.jks
+*.idsig
