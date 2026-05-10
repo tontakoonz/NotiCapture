@@ -26,7 +26,7 @@ public static final String WEBHOOK_URL = "https://webhook.site/your-uuid-here";
 public static final String APP_NAME = "NotiGateway";
 
 // 4 หลักท้ายบัญชีที่ต้องการรับ (คั่นด้วย ,) — เว้นว่าง = รับทุกบัญชี
-public static final String DEFAULT_ACCOUNT_FILTER = "8300,0711";
+public static final String DEFAULT_ACCOUNT_FILTER = "9999,0711";
 
 // Package name แอปธนาคารที่ monitor (คั่นด้วย ,)
 public static final String DEFAULT_APPS = "com.kasikornbank.k-mobile.banking,com.scb.phone,...";
@@ -43,10 +43,10 @@ public static final String DEFAULT_APPS = "com.kasikornbank.k-mobile.banking,com
   "app":       "com.kasikornbank.k-mobile.banking",
   "app_name":  "KPLUS",
   "title":     "K PLUS",
-  "text":      "รับเงินโอน 1,500.00 บาท จากบัญชี xxx-x-x8300-x",
+  "text":      "รับเงินโอน 1,500.00 บาท จากบัญชี xxx-x-x9999-x",
   "amount":    "1500.00",
   "direction": "IN",
-  "account":   "8300",
+  "account":   "9999",
   "from_name": "",
   "txid":      "md5hash",
   "time":      1715000000000
@@ -61,9 +61,9 @@ public static final String DEFAULT_APPS = "com.kasikornbank.k-mobile.banking,com
 
 | ธนาคาร | ตัวอย่าง Notification | หลักที่ดึง |
 |--------|----------------------|-----------|
-| SCB    | `X-0711`             | `0711`    |
-| KPLUS  | `xxx-x-x8300-x`      | `8300`    |
-| BBL    | `X-0133`             | `0133`    |
+| SCB    | `X-0123`             | `0123`    |
+| KPLUS  | `xxx-x-x9999-x`      | `9999`    |
+| BBL    | `X-0456`             | `0456`    |
 
 กรอก filter ในหน้าแอป หรือตั้งค่า `DEFAULT_ACCOUNT_FILTER` ใน `Config.java`
 
@@ -79,7 +79,7 @@ public static final String DEFAULT_APPS = "com.kasikornbank.k-mobile.banking,com
 
 ```bash
 # Clone
-git clone https://github.com/YOUR_USERNAME/NotiGateway.git
+git clone https://github.com/tontakoonz/NotiGateway.git
 cd NotiGateway
 
 # แก้ไข Config.java ก่อน build

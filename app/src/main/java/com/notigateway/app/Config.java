@@ -20,12 +20,12 @@ public class Config {
     // Emoji icon ที่แสดงในหัว
     public static final String APP_ICON_EMOJI = "⚡";
     // Footer text
-    public static final String APP_FOOTER = "⚡ NotiGateway v1.0  © 2025";
+    public static final String APP_FOOTER = "⚡ NotiGateway v1.0  © 2026";
 
     // ── Account Filter ────────────────────────────────
     // 4 หลักท้ายบัญชีที่ต้องการรับ (คั่นด้วย ,)
     // ถ้าเว้นว่างไว้ = รับทุกบัญชี
-    // ตัวอย่าง: "8300,0711,0133"
+    // ตัวอย่าง: "9999,0711,0133"
     public static final String DEFAULT_ACCOUNT_FILTER = "";
 
     // ── Monitored Apps ────────────────────────────────

@@ -217,7 +217,7 @@ public class MainActivity extends Activity {
         card.addView(sectionLabel("🏦  กรอง 4 หลักท้ายบัญชี (คั่นด้วย ,)"));
 
         TextView hint = new TextView(this);
-        hint.setText("ตัวอย่าง: SCB X-0711 → 0711 | KPLUS xxx-x-x8300-x → 8300\nเว้นว่าง = รับทุกบัญชี");
+        hint.setText("ตัวอย่าง: SCB X-0711 → 0711 | KPLUS xxx-x-x9999-x → 9999\nเว้นว่าง = รับทุกบัญชี");
         hint.setTextColor(C_MUTED);
         hint.setTextSize(11);
         LinearLayout.LayoutParams hintLp = new LinearLayout.LayoutParams(-1, -2);
@@ -225,7 +225,7 @@ public class MainActivity extends Activity {
         hint.setLayoutParams(hintLp);
         card.addView(hint);
 
-        editAccountFilter = makeEditText("เช่น 8300,0711,0133");
+        editAccountFilter = makeEditText("เช่น 9999,0711,0133");
         LinearLayout.LayoutParams editLp = new LinearLayout.LayoutParams(-1, -2);
         editLp.bottomMargin = dp(10);
         editAccountFilter.setLayoutParams(editLp);
